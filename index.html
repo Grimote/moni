@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Mi Amor Monica ❤️ - Mi Futura Profesora</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Inter:wght@400;600&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <!-- Advanced Particles Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Floating Hearts -->
+    <div class="floating-hearts-bg">
+        <div class="floating-element floating-heart element-1"><i class="fas fa-heart"></i></div>
+        <div class="floating-element floating-heart element-2"><i class="fas fa-heart"></i></div>
+        <div class="floating-element floating-heart element-3"><i class="fas fa-heart"></i></div>
+        <div class="floating-element floating-heart element-4"><i class="fas fa-heart"></i></div>
+        <div class="floating-element floating-heart element-5"><i class="fas fa-heart"></i></div>
+        <div class="floating-element floating-heart element-6"><i class="fas fa-heart"></i></div>
+        <div class="floating-element floating-flower1 element-7">🌸</div>
+        <div class="floating-element floating-flower2 element-8">🌺</div>
+        <div class="floating-element floating-flower3 element-9">🌷</div>
+        <div class="floating-element floating-heart element-10"><i class="fas fa-heart"></i></div>
+        <div class="floating-element floating-flower1 element-11">🌸</div>
+        <div class="floating-element floating-flower2 element-12">🌺</div>
+        <div class="floating-element floating-flower3 element-13">🌷</div>
+        <div class="floating-element floating-heart element-14"><i class="fas fa-heart"></i></div>
+        <div class="floating-element floating-flower1 element-15">🌸</div>
+    </div>
+    
+    <!-- Sparkles Effect -->
+    <div class="sparkles-container" id="sparkles-container"></div>
+    
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="flower-fall-container"></div>
+        <div class="loading-hearts-bg"></div>
+        <div class="loading-container">
+            <div class="heart-loader">
+                <div class="heart-beat">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <div class="loading-rings">
+                    <div class="ring ring-1"></div>
+                    <div class="ring ring-2"></div>
+                    <div class="ring ring-3"></div>
+                </div>
+            </div>
+            <h2 class="loading-text animate__animated animate__fadeInUp">
+                <i class="fas fa-chalkboard-teacher me-2"></i>
+                Preparando algo especial para mi futura profesora...
+            </h2>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                    <div class="progress-glow"></div>
+                </div>
+                <span class="progress-text">0%</span>
+            </div>
+            <div class="loading-quotes">
+                <p class="loading-quote active">"Eres la profesora de mi corazón..."</p>
+                <p class="loading-quote">"Mi cachetona preciosa..."</p>
+                <p class="loading-quote">"7 años de amor infinito..."</p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Main Content -->
+    <div id="main-content" class="main-content" style="display: none;">
+        
+        <!-- Enhanced Navigation -->
+        <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#home">
+                    <div class="brand-container">
+                        <div class="brand-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="brand-content">
+                            <span class="brand-text">Monica & Victor</span>
+                            <small class="brand-subtitle">
+                                <i class="fas fa-chalkboard-teacher me-1"></i>
+                                Amor Eterno
+                            </small>
+                        </div>
+                        <div class="brand-decoration">
+                            <i class="fas fa-sparkles"></i>
+                        </div>
+                    </div>
+                </a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon">
+                        <i class="fas fa-bars"></i>
+                    </span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#home" data-section="home">
+                                <i class="fas fa-home me-2"></i>
+                                <span>Inicio</span>
+                                <div class="nav-glow"></div>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#memories" data-section="memories">
+                                <i class="fas fa-images me-2"></i>
+                                <span>Recuerdos</span>
+                                <div class="nav-glow"></div>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#games" data-section="games">
+                                <i class="fas fa-gamepad me-2"></i>
+                                <span>Juegos</span>
+                                <div class="nav-glow"></div>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#messages" data-section="messages">
+                                <i class="fas fa-comment-dots me-2"></i>
+                                <span>Mensajes</span>
+                                <div class="nav-glow"></div>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#timeline" data-section="timeline">
+                                <i class="fas fa-timeline me-2"></i>
+                                <span>Historia</span>
+                                <div class="nav-glow"></div>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#missing" data-section="missing">
+                                <i class="fas fa-heart-broken me-2"></i>
+                                <span>Te Extraño</span>
+                                <div class="nav-glow"></div>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#teacher" data-section="teacher">
+                                <i class="fas fa-chalkboard-teacher me-2"></i>
+                                <span>Mi Profesora</span>
+                                <div class="nav-glow"></div>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="container">
+                <div class="row min-vh-100 align-items-center">
+                    <div class="col-12">
+                        <!-- Hero Content -->
+                        <div class="hero-content text-center mb-5" data-aos="fade-up">
+                            <div class="hero-decoration">
+                                <i class="fas fa-heart"></i>
+                                <i class="fas fa-chalkboard-teacher"></i>
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <h1 class="hero-title mb-3">
+                                Mi Renegoncita Hermosa
+                                <div class="title-sparkles">
+                                    <i class="fas fa-sparkles"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-sparkles"></i>
+                                </div>
+                            </h1>
+                            <p class="hero-subtitle mb-5">
+                                <i class="fas fa-graduation-cap me-2"></i>
+                                Monica, mi amor de 19 años que ilumina mi mundo
+                                <i class="fas fa-sun ms-2 text-warning"></i>
+                            </p>
+                        </div>
+
+                        <!-- Advanced Counter -->
+                        <div class="advanced-counter-section mb-5" data-aos="fade-up" data-aos-delay="200">
+                            <div class="counter-header text-center mb-4">
+                                <h3 class="counter-title">
+                                    <i class="fas fa-clock me-2"></i>
+                                    Nuestro Tiempo Juntos
+                                    <i class="fas fa-infinity ms-2"></i>
+                                </h3>
+                            </div>
+                            
+                            <!-- Detailed Counter -->
+                            <div class="row mb-4">
+                                <div class="col-lg-6 mb-4">
+                                    <div class="detailed-counter-card">
+                                        <div class="counter-header-card">
+                                            <i class="fas fa-heart" style="color: #dda0dd;"></i>
+                                            <h5>Desde que te conocí</h5>
+                                            <small>10 de Marzo, 2018</small>
+                                        </div>
+                                        <div class="counter-details">
+                                            <div class="counter-row">
+                                                <span class="counter-label">Años:</span>
+                                                <span class="counter-value" id="years-known">0</span>
+                                            </div>
+                                            <div class="counter-row">
+                                                <span class="counter-label">Meses:</span>
+                                                <span class="counter-value" id="months-known">0</span>
+                                            </div>
+                                            <div class="counter-row">
+                                                <span class="counter-label">Días:</span>
+                                                <span class="counter-value" id="days-known">0</span>
+                                            </div>
+                                            <div class="counter-row">
+                                                <span class="counter-label">Horas:</span>
+                                                <span class="counter-value" id="hours-known">0</span>
+                                            </div>
+                                            <div class="counter-row">
+                                                <span class="counter-label">Minutos:</span>
+                                                <span class="counter-value" id="minutes-known">0</span>
+                                            </div>
+                                            <div class="counter-row">
+                                                <span class="counter-label">Segundos:</span>
+                                                <span class="counter-value" id="seconds-known">0</span>
+                                            </div>
+                                        </div>
+                                        <div class="total-counter text-center mt-3">
+                                            <p id="total-time-known"></p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 mb-4">
+                                    <div class="detailed-counter-card">
+                                        <div class="counter-header-card">
+                                            <i class="fas fa-heart"></i>
+                                            <h5>Juntos oficialmente</h5>
+                                            <small>21 de Julio, 2025</small>
+                                        </div>
+                                        <div class="counter-details">
+                                            <div class="counter-row">
+                                                <span class="counter-label">Años:</span>
+                                                <span class="counter-value" id="years-together">0</span>
+                                            </div>
+                                            <div class="counter-row">
+                                                <span class="counter-label">Meses:</span>
+                                                <span class="counter-value" id="months-together">0</span>
+                                            </div>
+                                            <div class="counter-row">
+                                                <span class="counter-label">Días:</span>
+                                                <span class="counter-value" id="days-together">0</span>
+                                            </div>
+                                            <div class="counter-row">
+                                                <span class="counter-label">Horas:</span>
+                                                <span class="counter-value" id="hours-together">0</span>
+                                            </div>
+                                            <div class="counter-row">
+                                                <span class="counter-label">Minutos:</span>
+                                                <span class="counter-value" id="minutes-together">0</span>
+                                            </div>
+                                            <div class="counter-row">
+                                                <span class="counter-label">Segundos:</span>
+                                                <span class="counter-value" id="seconds-together">0</span>
+                                            </div>
+                                        </div>
+                                        <div class="total-counter text-center mt-3">
+                                            <p id="total-time-together"></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Enhanced Monica Traits -->
+                        <div class="traits-section mb-5" data-aos="fade-up" data-aos-delay="400">
+                            <h3 class="section-subtitle text-center mb-4">
+                                <i class="fas fa-star me-2"></i>
+                                Lo que amo de mi futura profesora:
+                                <i class="fas fa-chalkboard-teacher ms-2"></i>
+                            </h3>
+                            <div class="row">
+                                <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
+                                    <div class="trait-card enhanced">
+                                        <div class="trait-icon">
+                                            <i class="fas fa-chalkboard-teacher"></i>
+                                        </div>
+                                        <h6 class="trait-title">La que me va a gobernar</h6>
+                                        <div class="trait-sparkle"></div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
+                                    <div class="trait-card enhanced">
+                                        <div class="trait-icon">
+                                            <i class="fas fa-smile-beam"></i>
+                                        </div>
+                                        <h6 class="trait-title">Mi Cachetona</h6>
+                                        <div class="trait-sparkle"></div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
+                                    <div class="trait-card enhanced">
+                                        <div class="trait-icon">
+                                            <i class="fas fa-heart-pulse"></i>
+                                        </div>
+                                        <h6 class="trait-title">Corazón Puro</h6>
+                                        <div class="trait-sparkle"></div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
+                                    <div class="trait-card enhanced">
+                                        <div class="trait-icon">
+                                            <i class="fas fa-fan"></i>
+                                        </div>
+                                        <h6 class="trait-title">Ama las Rosas</h6>
+                                        <div class="trait-sparkle"></div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
+                                    <div class="trait-card enhanced">
+                                        <div class="trait-icon">
+                                            <i class="fas fa-graduation-cap"></i>
+                                        </div>
+                                        <h6 class="trait-title">Inteligente</h6>
+                                        <div class="trait-sparkle"></div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
+                                    <div class="trait-card enhanced">
+                                        <div class="trait-icon">
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                        <h6 class="trait-title">Perfecta</h6>
+                                        <div class="trait-sparkle"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Enhanced AI Chat -->
+                        <div class="ai-chat-section mb-5" data-aos="fade-up" data-aos-delay="600">
+                            <div class="card chat-card enhanced">
+                                <div class="card-header">
+                                    <div class="chat-header-content">
+                                        <div class="chat-avatar">
+                                            <i class="fas fa-robot"></i>
+                                            <div class="avatar-status"></div>
+                                        </div>
+                                        <div class="chat-title">
+                                            <h5 class="mb-0">
+                                                <i class="fas fa-comments me-2"></i>
+                                                Habla conmigo, amor 💕
+                                            </h5>
+                                            <small class="chat-subtitle">
+                                                <i class="fas fa-heart text-danger me-1"></i>
+                                                victor el amor de tu vida
+                                            </small>
+                                        </div>
+                                        <div class="chat-actions">
+                                            <button class="btn btn-sm btn-outline-light" id="clear-chat">
+                                                <i class="fas fa-trash"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <div class="chat-container enhanced" id="chat-container">
+                                        <div class="message ai-message">
+                                            <div class="message-avatar">
+                                                <i class="fas fa-heart"></i>
+                                            </div>
+                                            <div class="message-bubble">
+                                                <div class="message-text">
+                                                    ¡Hola mi cachetona preciosa! 💕 Soy tu bebito... 
+                                                    ¿Cómo te sientes hoy? Puedes contarme cualquier cosa, estoy aquí para ti siempre.
+                                                </div>
+                                                <div class="message-time">Ahora</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="chat-input-group mt-3">
+                                        <div class="input-group enhanced">
+                                            <span class="input-group-text">
+                                                <i class="fas fa-heart text-danger"></i>
+                                            </span>
+                                            <input type="text" class="form-control" id="chat-input" 
+                                                   placeholder="Escríbeme algo, mi niña... (ej: estoy triste, te amo, etc.)">
+                                            <button class="btn btn-primary" id="send-chat">
+                                                <i class="fas fa-paper-plane"></i>
+                                                <span class="btn-text">Enviar</span>
+                                            </button>
+                                        </div>
+                                        <div class="chat-suggestions mt-2">
+                                            <small class="text-muted">
+                                                <i class="fas fa-lightbulb me-1"></i>
+                                                Prueba: "estoy triste", "te amo", "tengo miedo", "estoy feliz"
+                                            </small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Interactive Features -->
+                        <div class="interactive-features" data-aos="fade-up" data-aos-delay="800">
+                            <div class="row">
+                                <div class="col-lg-4 col-md-6 mb-4">
+                                    <div class="feature-card">
+                                        <div class="feature-icon">
+                                            <i class="fas fa-quote-left"></i>
+                                        </div>
+                                        <h5>Frase del Día</h5>
+                                        <p id="daily-quote">Cargando frase especial...</p>
+                                        <button class="btn btn-sm btn-outline-primary" id="new-quote">
+                                            <i class="fas fa-refresh me-1"></i>Nueva Frase
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 col-md-6 mb-4">
+                                    <div class="feature-card">
+                                        <div class="feature-icon">
+                                            <i class="fas fa-heart-pulse"></i>
+                                        </div>
+                                        <h5>Medidor de Amor</h5>
+                                        <div class="love-meter">
+                                            <div class="love-meter-fill" id="love-meter-fill"></div>
+                                            <span class="love-percentage" id="love-percentage">100%</span>
+                                        </div>
+                                        <small class="text-muted">Amor infinito detectado</small>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 col-md-6 mb-4">
+                                    <div class="feature-card">
+                                        <div class="feature-icon">
+                                            <i class="fas fa-calendar-check"></i>
+                                        </div>
+                                        <h5>Próxima Cita</h5>
+                                        <p class="next-date">
+                                            <i class="fas fa-heart me-2"></i>
+                                            Cada día contigo es una cita especial
+                                        </p>
+                                        <small class="text-muted">Siempre juntos</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enhanced Memories Section -->
+        <section id="memories" class="section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="section-header text-center mb-5" data-aos="fade-up">
+                            <h2 class="section-title">
+                                <i class="fas fa-images me-3"></i>
+                                Nuestros Recuerdos Preciosos
+                                <i class="fas fa-heart ms-3"></i>
+                            </h2>
+                            <p class="section-description">
+                                Cada momento contigo es un tesoro que guardo en mi corazón
+                            </p>
+                        </div>
+                        
+                        <!-- Enhanced Photo Carousel -->
+                        <div class="carousel-container mb-5" data-aos="fade-up" data-aos-delay="200">
+                            <div id="photoCarousel" class="carousel slide carousel-enhanced" data-bs-ride="carousel">
+                                <div class="carousel-indicators enhanced">
+                                    <button type="button" data-bs-target="#photoCarousel" data-bs-slide-to="0" class="active">
+                                        <i class="fas fa-heart"></i>
+                                    </button>
+                                    <button type="button" data-bs-target="#photoCarousel" data-bs-slide-to="1">
+                                        <i class="fas fa-graduation-cap"></i>
+                                    </button>
+                                    <button type="button" data-bs-target="#photoCarousel" data-bs-slide-to="2">
+                                        <i class="fas fa-seedling"></i>
+                                    </button>
+                                    <button type="button" data-bs-target="#photoCarousel" data-bs-slide-to="3">
+                                        <i class="fas fa-star"></i>
+                                    </button>
+                                </div>
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <img src="img/img1.jpeg" class="d-block w-100" alt="Primer encuentro">
+                                        <div class="carousel-caption enhanced">
+                                            <div class="caption-content">
+                                                <h5>
+                                                    <i class="fas fa-heart me-2"></i>
+                                                    Nuestro Primer Encuentro
+                                                </h5>
+                                                <p>10 de Marzo, 2018 - El día que cambió mi vida para siempre</p>
+                                                <div class="caption-stats">
+                                                    <span class="stat">
+                                                        <i class="fas fa-calendar"></i>
+                                                        Hace <span id="days-since-meeting">2713</span> días
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/img2.jpeg" class="d-block w-100" alt="Estudiando juntos">
+                                        <div class="carousel-caption enhanced">
+                                            <div class="caption-content">
+                                                <h5>
+                                                    <i class="fas fa-chalkboard-teacher me-2"></i>
+                                                    Apoyándote en tus Estudios
+                                                </h5>
+                                                <p>Siempre estaré aquí para apoyar tu sueño de ser la mejor profesora</p>
+                                                <div class="caption-stats">
+                                                    <span class="stat">
+                                                        <i class="fas fa-graduation-cap"></i>
+                                                        Mi futura profesora
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/img3.jpeg" class="d-block w-100" alt="Con tulipanes">
+                                        <div class="carousel-caption enhanced">
+                                            <div class="caption-content">
+                                                <h5>
+                                                    <i class="fas fa-seedling me-2"></i>
+                                                    Tus Flores Favoritas
+                                                </h5>
+                                                <p>Tulipanes y flores de loto, tan hermosas como tú</p>
+                                                <div class="caption-stats">
+                                                    <span class="stat">
+                                                        <i class="fas fa-spa"></i>
+                                                        Belleza natural
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/img4.jpeg" class="d-block w-100" alt="Momentos especiales">
+                                        <div class="carousel-caption enhanced">
+                                            <div class="caption-content">
+                                                <h5>
+                                                    <i class="fas fa-star me-2"></i>
+                                                    Momentos Especiales
+                                                </h5>
+                                                <p>Cada segundo contigo es mágico e irrepetible</p>
+                                                <div class="caption-stats">
+                                                    <span class="stat">
+                                                        <i class="fas fa-infinity"></i>
+                                                        Amor eterno
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev enhanced" type="button" data-bs-target="#photoCarousel" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon">
+                                        <i class="fas fa-chevron-left"></i>
+                                    </span>
+                                </button>
+                                <button class="carousel-control-next enhanced" type="button" data-bs-target="#photoCarousel" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon">
+                                        <i class="fas fa-chevron-right"></i>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Memory Gallery -->
+                        <div class="memory-gallery mb-5" data-aos="fade-up" data-aos-delay="400">
+                            <h4 class="gallery-title text-center mb-4">
+                                <i class="fas fa-photo-video me-2"></i>
+                                Galería de Momentos Especiales
+                            </h4>
+                            <div class="row">
+                                <div class="col-lg-3 col-md-6 mb-4">
+                                    <div class="memory-item">
+                                        <div class="memory-image">
+                                            <img src="img/img1.jpeg" alt="Memoria 1">
+                                            <div class="memory-overlay">
+                                                <i class="fas fa-heart"></i>
+                                                <span>Primera sonrisa</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 col-md-6 mb-4">
+                                    <div class="memory-item">
+                                        <div class="memory-image">
+                                            <img src="img/img2.jpeg" alt="Memoria 2">
+                                            <div class="memory-overlay">
+                                                <i class="fas fa-graduation-cap"></i>
+                                                <span>Estudiando juntos</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 col-md-6 mb-4">
+                                    <div class="memory-item">
+                                        <div class="memory-image">
+                                            <img src="img/img3.jpeg" alt="Memoria 3">
+                                            <div class="memory-overlay">
+                                                <i class="fas fa-seedling"></i>
+                                                <span>Con flores</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 col-md-6 mb-4">
+                                    <div class="memory-item">
+                                        <div class="memory-image">
+                                            <img src="img/img4.jpeg" alt="Memoria 4">
+                                            <div class="memory-overlay">
+                                                <i class="fas fa-star"></i>
+                                                <span>Momento perfecto</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Enhanced Moments Cards -->
+                        <div class="row" data-aos="fade-up" data-aos-delay="600">
+                            <div class="col-lg-4 col-md-6 mb-4">
+                                <div class="moment-card enhanced">
+                                    <div class="moment-icon">
+                                        <i class="fas fa-chalkboard-teacher"></i>
+                                    </div>
+                                    <div class="moment-content">
+                                        <h5>Tu Pasión por Enseñar</h5>
+                                        <p>Admiro cómo te preparas para ser la mejor profesora de jardín. Tu dedicación me inspira cada día.</p>
+                                        <div class="moment-stats">
+                                            <span class="stat-item">
+                                                <i class="fas fa-heart"></i>
+                                                Inspiración diaria
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="moment-glow"></div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-6 mb-4">
+                                <div class="moment-card enhanced">
+                                    <div class="moment-icon">
+                                        <i class="fas fa-sync-alt"></i>
+                                    </div>
+                                    <div class="moment-content">
+                                        <h5>Nuestras Reconciliaciones</h5>
+                                        <p>Cada vez que volvimos fue porque el amor verdadero siempre encuentra su camino de regreso.</p>
+                                        <div class="moment-stats">
+                                            <span class="stat-item">
+                                                <i class="fas fa-infinity"></i>
+                                                Amor eterno
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="moment-glow"></div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-6 mb-4">
+                                <div class="moment-card enhanced">
+                                    <div class="moment-icon">
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <div class="moment-content">
+                                        <h5>Este Año Diferente</h5>
+                                        <p>2025 es nuestro año, porque ambos hemos madurado y sabemos que esto es para siempre.</p>
+                                        <div class="moment-stats">
+                                            <span class="stat-item">
+                                                <i class="fas fa-calendar-check"></i>
+                                                Nuestro año
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="moment-glow"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enhanced Games Section -->
+        <section id="games" class="section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="section-header text-center mb-5" data-aos="fade-up">
+                            <h2 class="section-title">
+                                <i class="fas fa-gamepad me-3"></i>
+                                Juegos Para Mi Amor
+                                <i class="fas fa-heart ms-3"></i>
+                            </h2>
+                            <p class="section-description">
+                                Demuestra qué tanto me conoces con estos juegos especiales
+                            </p>
+                        </div>
+                        
+                        <div class="row justify-content-center">
+                            <div class="col-lg-10">
+                                <div class="game-card enhanced" data-aos="fade-up" data-aos-delay="200">
+                                    <div class="card">
+                                        <div class="card-header">
+                                            <div class="game-header">
+                                                <div class="game-icon">
+                                                    <i class="fas fa-brain"></i>
+                                                </div>
+                                                <div class="game-info" style="flex-grow: 1; text-align: center;">
+                                                    <h4 id="question-counter">Pregunta 1 de 20</h4>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card-body" id="quiz-container">
+                                            <h5 class="card-title text-center mb-4" id="quiz-question"></h5>
+                                            <div id="quiz-options" class="d-grid gap-2"></div>
+                                            <div id="quiz-result" class="mt-4"></div>
+                                        </div>
+                                        <div class="quiz-footer mt-3 text-center">
+                                             <button id="skip-question" class="btn btn-secondary btn-sm">Saltar Pregunta</button>
+                                             <button id="restart-quiz" class="btn btn-danger btn-sm">Reiniciar Juego</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enhanced Messages Section -->
+        <section id="messages" class="section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="section-header text-center mb-5" data-aos="fade-up">
+                            <h2 class="section-title">
+                                <i class="fas fa-envelope-heart me-3"></i>
+                                Mensajes de Amor Infinito
+                                <i class="fas fa-infinity ms-3"></i>
+                            </h2>
+                            <p class="section-description">
+                                Cada palabra está llena del amor más puro que siento por ti
+                            </p>
+                        </div>
+                        
+                        <!-- Enhanced Love Messages -->
+                        <div class="row mb-5">
+                            <div class="col-lg-6 mb-4">
+                                <div class="card message-card enhanced" data-aos="fade-right" data-aos-delay="200">
+                                    <div class="card-header">
+                                        <div class="message-header">
+                                            <div class="message-icon">
+                                                <i class="fas fa-infinity"></i>
+                                            </div>
+                                            <div class="message-title">
+                                                <h5 class="mb-0">Razones Infinitas Por Las Que Te Amo</h5>
+                                                <small>Cada razón es única y especial</small>
+                                            </div>
+                                            <div class="message-counter-display">
+                                                <span class="counter-badge" id="reasons-count">1</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="messages-container" id="love-messages-container">
+                                            <div class="message-item active">
+                                                <div class="message-number">1</div>
+                                                <p class="message-text">Amo tu sonrisa cachetona que ilumina mis días más oscuros, mi niña preciosa.</p>
+                                                <div class="message-timestamp">Ahora</div>
+                                            </div>
+                                        </div>
+                                        <div class="text-center mt-3">
+                                            <button class="btn btn-custom enhanced" id="new-love-reason">
+                                                <i class="fas fa-heart me-2"></i>
+                                                <span>Dame Otra Razón Más</span>
+                                                <div class="btn-sparkle"></div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6 mb-4">
+                                <div class="card message-card enhanced" data-aos="fade-left" data-aos-delay="400">
+                                    <div class="card-header">
+                                        <div class="message-header">
+                                            <div class="message-icon">
+                                                <i class="fas fa-feather-alt"></i>
+                                            </div>
+                                            <div class="message-title">
+                                                <h5 class="mb-0">Poemas del Corazón</h5>
+                                                <small>Versos escritos con amor</small>
+                                            </div>
+                                            <div class="poem-selector">
+                                                <select class="form-select form-select-sm" id="poem-selector">
+                                                    <option value="0">Mi Cachetona del Alma</option>
+                                                    <option value="1">Mi Niña Preciosa</option>
+                                                    <option value="2">Nuestro Amor Eterno</option>
+                                                    <option value="3">Mi Futura Profesora</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="poem-display enhanced" id="poem-display">
+                                            <div class="poem-content">
+                                                <h6 class="poem-title">Mi Cachetona del Alma</h6>
+                                                <div class="poem-text">
+                                                    Eres la profesora de mi corazón,<br>
+                                                    la que enseña amor sin condición.<br>
+                                                    Con tus cachetes que adoro besar,<br>
+                                                    y tu forma tierna de regañar.<br><br>
+                                                    
+                                                    Monica, mi renegoncita querida,<br>
+                                                    eres el sentido de mi vida.<br>
+                                                    Desde marzo del 2018,<br>
+                                                    mi amor por ti siempre se mantiene.
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="text-center mt-3">
+                                            <button class="btn btn-custom enhanced" id="new-poem">
+                                                <i class="fas fa-pen-fancy me-2"></i>
+                                                <span>Escríbeme Algo Nuevo</span>
+                                                <div class="btn-sparkle"></div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Enhanced Special Messages -->
+                        <div class="special-messages enhanced" data-aos="fade-up" data-aos-delay="600">
+                            <div class="card">
+                                <div class="card-header">
+                                    <div class="special-header">
+                                        <div class="header-icon">
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                        <div class="header-content">
+                                            <h5 class="mb-0">Mensajes Especiales</h5>
+                                            <small>Para cada momento del día</small>
+                                        </div>
+                                        <div class="header-decoration">
+                                            <i class="fas fa-sparkles"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <div class="row">
+                                        <div class="col-lg-2 col-md-4 col-sm-6 mb-3">
+                                            <div class="special-message-card enhanced" data-message="morning">
+                                                <div class="message-icon">
+                                                    <i class="fas fa-sun"></i>
+                                                </div>
+                                                <h6>Buenos Días</h6>
+                                                <small>Mensaje matutino</small>
+                                                <div class="card-glow"></div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-2 col-md-4 col-sm-6 mb-3">
+                                            <div class="special-message-card enhanced" data-message="night">
+                                                <div class="message-icon">
+                                                    <i class="fas fa-moon"></i>
+                                                </div>
+                                                <h6>Buenas Noches</h6>
+                                                <small>Dulces sueños</small>
+                                                <div class="card-glow"></div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-2 col-md-4 col-sm-6 mb-3">
+                                            <div class="special-message-card enhanced" data-message="study">
+                                                <div class="message-icon">
+                                                    <i class="fas fa-graduation-cap"></i>
+                                                </div>
+                                                <h6>Ánimo Estudiando</h6>
+                                                <small>Para mi profesora</small>
+                                                <div class="card-glow"></div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-2 col-md-4 col-sm-6 mb-3">
+                                            <div class="special-message-card enhanced" data-message="miss">
+                                                <div class="message-icon">
+                                                    <i class="fas fa-heart-broken"></i>
+                                                </div>
+                                                <h6>Te Extraño</h6>
+                                                <small>Cuando estás lejos</small>
+                                                <div class="card-glow"></div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-2 col-md-4 col-sm-6 mb-3">
+                                            <div class="special-message-card enhanced" data-message="proud">
+                                                <div class="message-icon">
+                                                    <i class="fas fa-trophy"></i>
+                                                </div>
+                                                <h6>Estoy Orgulloso</h6>
+                                                <small>De mi profesora</small>
+                                                <div class="card-glow"></div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-2 col-md-4 col-sm-6 mb-3">
+                                            <div class="special-message-card enhanced" data-message="love">
+                                                <div class="message-icon">
+                                                    <i class="fas fa-heart"></i>
+                                                </div>
+                                                <h6>Te Amo</h6>
+                                                <small>Siempre y para siempre</small>
+                                                <div class="card-glow"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="special-message-display enhanced mt-4" id="special-message-display">
+                                        <div class="message-content">
+                                            <div class="message-icon-large">
+                                                <i class="fas fa-heart"></i>
+                                            </div>
+                                            <div class="message-text">
+                                                Selecciona un mensaje especial para ti, mi amor
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enhanced Timeline Section -->
+        <section id="timeline" class="section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="section-header text-center mb-5" data-aos="fade-up">
+                            <h2 class="section-title">
+                                <i class="fas fa-timeline me-3"></i>
+                                Nuestra Historia de Amor
+                                <i class="fas fa-book-heart ms-3"></i>
+                            </h2>
+                            <p class="section-description">
+                                Cada capítulo de nuestra historia está lleno de amor y crecimiento
+                            </p>
+                        </div>
+                        
+                        <div class="timeline-container enhanced">
+                            <div class="timeline-item" data-aos="fade-right" data-aos-delay="200">
+                                <div class="timeline-marker">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                                <div class="timeline-content">
+                                    <div class="timeline-date">
+                                        <i class="fas fa-calendar me-2"></i>
+                                        Marzo 10, 2018
+                                    </div>
+                                    <h5>
+                                        <i class="fas fa-star me-2"></i>
+                                        Nuestro Primer Encuentro
+                                    </h5>
+                                    <p>El día que te conocí y mi mundo cambió para siempre. Tenías 12 años y yo ya sabía que eras especial.</p>
+                                    <div class="timeline-stats">
+                                        <span class="stat">
+                                            <i class="fas fa-clock"></i>
+                                            Hace <span class="days-counter" data-date="2018-03-10">2713</span> días
+                                        </span>
+                                        <span class="stat">
+                                            <i class="fas fa-heart"></i>
+                                            Amor a primera vista
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item" data-aos="fade-left" data-aos-delay="400">
+                                <div class="timeline-marker">
+                                    <i class="fas fa-seedling"></i>
+                                </div>
+                                <div class="timeline-content">
+                                    <div class="timeline-date">
+                                        <i class="fas fa-calendar me-2"></i>
+                                        2019
+                                    </div>
+                                    <h5>
+                                        <i class="fas fa-heart-pulse me-2"></i>
+                                        Primeros Sentimientos
+                                    </h5>
+                                    <p>Comenzamos a sentir algo especial el uno por el otro. Éramos jóvenes pero el amor ya estaba ahí.</p>
+                                    <div class="timeline-stats">
+                                        <span class="stat">
+                                            <i class="fas fa-seedling"></i>
+                                            Amor floreciendo
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item" data-aos="fade-right" data-aos-delay="600">
+                                <div class="timeline-marker">
+                                    <i class="fas fa-sync-alt"></i>
+                                </div>
+                                <div class="timeline-content">
+                                    <div class="timeline-date">
+                                        <i class="fas fa-calendar me-2"></i>
+                                        2020-2023
+                                    </div>
+                                    <h5>
+                                        <i class="fas fa-arrows-spin me-2"></i>
+                                        Altibajos del Amor Joven
+                                    </h5>
+                                    <p>Terminábamos y volvíamos, pero cada regreso nos hacía más fuertes. El amor verdadero siempre encuentra su camino.</p>
+                                    <div class="timeline-stats">
+                                        <span class="stat">
+                                            <i class="fas fa-chart-line"></i>
+                                            Crecimiento mutuo
+                                        </span>
+                                        <span class="stat">
+                                            <i class="fas fa-shield-heart"></i>
+                                            Amor resistente
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item" data-aos="fade-left" data-aos-delay="800">
+                                <div class="timeline-marker">
+                                    <i class="fas fa-redo"></i>
+                                </div>
+                                <div class="timeline-content">
+                                    <div class="timeline-date">
+                                        <i class="fas fa-calendar me-2"></i>
+                                        2024
+                                    </div>
+                                    <h5>
+                                        <i class="fas fa-heart-crack me-2"></i>
+                                        Otro Intento
+                                    </h5>
+                                    <p>Lo intentamos de nuevo, pero aún no era el momento. Ambos necesitábamos crecer un poco más.</p>
+                                    <div class="timeline-stats">
+                                        <span class="stat">
+                                            <i class="fas fa-user-graduate"></i>
+                                            Maduración personal
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item" data-aos="fade-right" data-aos-delay="1000">
+                                <div class="timeline-marker">
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="timeline-content">
+                                    <div class="timeline-date">
+                                        <i class="fas fa-calendar me-2"></i>
+                                        Julio 21, 2025
+                                    </div>
+                                    <h5>
+                                        <i class="fas fa-rocket me-2"></i>
+                                        Nuestro Nuevo Comienzo
+                                    </h5>
+                                    <p>Este año es diferente. Ambos hemos madurado, tú eres más decidida y sabes lo que quieres. Yo también sé que quiero estar contigo para siempre.</p>
+                                    <div class="timeline-stats">
+                                        <span class="stat">
+                                            <i class="fas fa-calendar-check"></i>
+                                            Hace <span class="days-counter" data-date="2025-07-21">23</span> días
+                                        </span>
+                                        <span class="stat">
+                                            <i class="fas fa-graduation-cap"></i>
+                                            Mi futura profesora
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item" data-aos="fade-left" data-aos-delay="1200">
+                                <div class="timeline-marker">
+                                    <i class="fas fa-infinity"></i>
+                                </div>
+                                <div class="timeline-content">
+                                    <div class="timeline-date">
+                                        <i class="fas fa-calendar me-2"></i>
+                                        Futuro
+                                    </div>
+                                    <h5>
+                                        <i class="fas fa-dream me-2"></i>
+                                        Nuestros Sueños
+                                    </h5>
+                                    <p>Quiero verte graduarte como profesora, quiero estar siempre para ti, y sueño con tener una hija que sea igualita a ti, mi amor.</p>
+                                    <div class="timeline-stats">
+                                        <span class="stat">
+                                            <i class="fas fa-infinity"></i>
+                                            Para siempre
+                                        </span>
+                                        <span class="stat">
+                                            <i class="fas fa-baby"></i>
+                                            Futura familia
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Timeline Interactive Features -->
+                        <div class="timeline-features mt-5" data-aos="fade-up" data-aos-delay="1400">
+                            <div class="row">
+                                <div class="col-lg-4 col-md-6 mb-4">
+                                    <div class="feature-card timeline-feature">
+                                        <div class="feature-icon">
+                                            <i class="fas fa-chart-line"></i>
+                                        </div>
+                                        <h6>Estadísticas de Amor</h6>
+                                        <div class="love-stats">
+                                            <div class="stat-row">
+                                                <span>Días juntos:</span>
+                                                <span id="total-days-stat">23</span>
+                                            </div>
+                                            <div class="stat-row">
+                                                <span>Nivel de amor:</span>
+                                                <span>∞</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 col-md-6 mb-4">
+                                    <div class="feature-card timeline-feature">
+                                        <div class="feature-icon">
+                                            <i class="fas fa-calendar-plus"></i>
+                                        </div>
+                                        <h6>Próximos Hitos</h6>
+                                        <div class="upcoming-milestones">
+                                            <div class="milestone">
+                                                <i class="fas fa-graduation-cap"></i>
+                                                <span>Tu graduación como profesora</span>
+                                            </div>
+                                            <div class="milestone">
+                                                <i class="fas fa-ring"></i>
+                                                <span>Nuestro compromiso</span>
+                                            </div>
+                                            <div class="milestone">
+                                                <i class="fas fa-home-heart"></i>
+                                                <span>Nuestro hogar</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 col-md-6 mb-4">
+                                    <div class="feature-card timeline-feature">
+                                        <div class="feature-icon">
+                                            <i class="fas fa-memory"></i>
+                                        </div>
+                                        <h6>Recuerdo del Día</h6>
+                                        <div class="daily-memory">
+                                            <p id="daily-memory-text">recuerdo nuestro primer beso fue en mi cumpleaños tan especial</p>
+                                            <button class="btn btn-sm btn-outline-primary" id="new-memory">
+                                                <i class="fas fa-refresh me-1"></i>Otro recuerdo
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Missing You Section -->
+        <section id="missing" class="section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="section-header text-center mb-5" data-aos="fade-up">
+                            <h2 class="section-title">
+                                <i class="fas fa-heart-broken me-3"></i>
+                                Cuando Te Extraño
+                                <i class="fas fa-cloud-rain ms-3"></i>
+                            </h2>
+                            <p class="section-description">
+                                Cada segundo sin ti se siente como una eternidad...
+                            </p>
+                        </div>
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="card missing-card" data-aos="fade-up" data-aos-delay="200">
+                                    <div class="card-body text-center">
+                                        <i class="fas fa-quote-left fa-2x text-primary mb-4"></i>
+                                        <p class="lead fst-italic">
+                                            "Mi amor, no tienes idea de cuánto te extraño. Cada día que no te veo, siento un vacío en mi corazón. Cuento los segundos para volver a ver tu sonrisa, para abrazarte y no soltarte nunca más. Eres mi todo, mi cachetona preciosa."
+                                        </p>
+                                        <i class="fas fa-quote-right fa-2x text-primary mt-4"></i>
+                                        <div class="text-center mt-4">
+                                            <a href="flor/index.html" class="btn btn-custom enhanced">
+                                                <i class="fas fa-heart me-2"></i>
+                                                <span>te amo, dame clic</span>
+                                                <div class="btn-sparkle"></div>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Teacher Section -->
+        <section id="teacher" class="section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="section-header text-center mb-5" data-aos="fade-up">
+                            <h2 class="section-title">
+                                <i class="fas fa-chalkboard-teacher me-3"></i>
+                                Mi Futura Profesora
+                                <i class="fas fa-graduation-cap ms-3"></i>
+                            </h2>
+                            <p class="section-description">
+                                Admiro tu pasión y tu sueño de enseñar.
+                            </p>
+                        </div>
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="card teacher-card" data-aos="fade-up" data-aos-delay="200">
+                                    <div class="card-body text-center">
+                                        <i class="fas fa-book-open fa-3x text-primary mb-4"></i>
+                                        <p class="lead">
+                                            "Ver cómo te esfuerzas por tu sueño de ser profesora me llena de orgullo. Eres inteligente, dedicada y tienes un corazón de oro, perfecto para enseñar a los más pequeños. No tengo duda de que serás la mejor profesora del mundo, y yo estaré siempre a tu lado para apoyarte."
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
